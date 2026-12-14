@@ -12,7 +12,7 @@ body {
   margin: 0;
   overflow: hidden;
 
-  /* fond du mock-up Figma */
+
   background-image: url("assets/background.png");
   background-size: cover;
   background-position: center;
@@ -20,7 +20,7 @@ body {
 }
 
 .app {
-    /* position du calendrier dans le mock-up (1466 × 822) */
+    
     position: absolute;
     left: 1213px;
     top: 392px;

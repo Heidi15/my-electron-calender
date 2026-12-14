@@ -13,7 +13,7 @@ function updateCalendar() {
 
 updateCalendar();
 
-// Horloge : heures:minutes:secondes, mise à jour chaque seconde
+// Horloge : heures:minutes:secondes  mise à jour chaque seconde
 function updateClock() {
     const now = new Date();
     const pad = (n) => String(n).padStart(2, "0");
@@ -24,5 +24,5 @@ function updateClock() {
 updateClock();
 setInterval(() => {
     updateClock();
-    updateCalendar(); // change aussi le jour à minuit
+    updateCalendar(); // change  le jour à minuit
 }, 1000);
