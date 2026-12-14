@@ -1,42 +1,51 @@
-# Little Calendar
+# My Little Calendar 🌸
 
-Une petite app de bureau faite avec [Electron](https://www.electronjs.org/). Elle affiche la date du jour et l'heure sur un fond d'écran pastel.
+A cute, translucent, pastel desktop widget displaying the current date and a live digital clock, built with **Electron**, **HTML**, **CSS**, and **JavaScript**.
 
-- Le jour et le mois en cours (`14` / `december`)
-- Une horloge avec les heures, les minutes et les secondes, mise à jour chaque seconde
-- Un fond d'écran illustré, avec le calendrier posé à droite
-- Une fenêtre sans bordure, que l'on déplace en la faisant glisser
+![My Little Calendar Preview](assets/preview.png)
 
-## Installation
+## ✨ Features
+- **Live Date & Clock:** Displays the current day and month (`14` / `december`) and a real-time clock (`HH:MM:SS`), updated every second.
+- **Aesthetic Pastel UI:** Soft lavender & pink translucent design on an illustrated wallpaper, with the calendar on the right.
+- **Frameless & Draggable:** Floating window (`1466×822`) you can drag anywhere on your desktop.
 
-Il faut [Node.js](https://nodejs.org/) installé sur l'ordinateur.
+## 🚀 Getting Started
+
+### Prerequisites
+- [Node.js](https://nodejs.org/) installed on your machine
+
+### Installation
 
 ```bash
-git clone <url-du-depot>
-cd electron-app
+git clone https://github.com/Heidi15/my-electron-calender.git
+cd my-electron-calender
 npm install
 ```
 
-## Lancer l'app
+### Run the app
 
 ```bash
 npm start
 ```
 
-La fenêtre n'a pas de bordure, donc pas de bouton pour la fermer : clique dessus puis fais **Cmd+Q** (ou **Alt+F4** sous Windows).
+The window is frameless, so it has no close button: click on it, then press **Cmd+Q** (or **Alt+F4** on Windows).
 
-Pendant que tu modifies `index.html`, `styles.css` ou `script.js`, recharge la fenêtre avec **Cmd+R** au lieu de relancer l'app. Si tu modifies `main.js`, relance l'app.
+While editing `index.html`, `styles.css` or `script.js`, reload the window with **Cmd+R** instead of restarting the app. If you edit `main.js`, restart the app.
 
-## Structure
+## 📁 Project Structure
 
-| Fichier | Rôle |
+| File | Purpose |
 | --- | --- |
-| `main.js` | Crée la fenêtre Electron (taille 1466×822, sans bordure) |
-| `index.html` | Le contenu : titre, jour, mois, horloge |
-| `styles.css` | Le style : fond d'écran, cadres, position du calendrier |
-| `script.js` | Remplit la date et l'heure, et les met à jour chaque seconde |
-| `assets/` | Les images : fond d'écran et cadres du calendrier |
+| `main.js` | Creates the Electron window (1466×822, frameless) |
+| `index.html` | The content: title, day, month, clock |
+| `styles.css` | The styling: wallpaper, frames, calendar position |
+| `script.js` | Fills in the date and time, and updates them every second |
+| `assets/` | Images: wallpaper and calendar frames |
 
-## Police
+## 🔤 Font
 
-Le design utilise la police **Pixeboy**. Elle n'est pas incluse dans le dépôt : sans elle, le texte s'affiche dans une police par défaut. Pour l'avoir, installe-la sur ton ordinateur, ou ajoute son fichier dans `assets/` avec un `@font-face` dans `styles.css`.
+The design uses the **Pixeboy** font. It is not included in the repository: without it, the text falls back to a default font. To get it, install it on your computer, or add the font file to `assets/` with an `@font-face` rule in `styles.css`.
+
+---
+
+Made with 💜 by **Heidi Iroudayaradjou**
